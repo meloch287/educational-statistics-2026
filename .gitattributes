@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.ipynb text eol=lf
+data/reference/* -text
+data/reference/orel_raw.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

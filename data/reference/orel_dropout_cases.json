@@ -1,0 +1,28 @@
+[
+  {
+    "source_key": "e8cff5554747",
+    "source_url": "https://oreluniver.ru/public/file/resulteducation/selfexamination/2025/44_03_05_%D0%9F%D0%B5%D0%B4_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7.%2C%20%D0%94%D0%BE%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.docx",
+    "source_sha256": "e30c1276ba769751c2272803083fbd36325287c74b271f15cad01a5cd9db5c39",
+    "source_table": 3,
+    "source_row": 3,
+    "locator": "Приложение 3, таблица и примечание после неё",
+    "program": "44.03.05 Дошкольное образование и Дополнительное образование",
+    "academic_year": "2024/2025",
+    "winter": {
+      "denominator_n": 17,
+      "passed_n": 12,
+      "absolute_pct_reported": 70.5,
+      "quality_pct_reported": 70.5
+    },
+    "summer": {
+      "denominator_n": 12,
+      "passed_n": 12,
+      "absolute_pct_reported": 100,
+      "quality_pct_reported": 100
+    },
+    "dismissed_n": 5,
+    "dismissal_date": "2025-05-14",
+    "order_number": "11321",
+    "interpretation": "Процент вырос при неизменных 12 успешно аттестованных и уменьшении контингента. Причинный эффект обучения не оценивается."
+  }
+]
